@@ -1,0 +1,51 @@
+body{
+  margin: 0;
+  /* dans le menu pour éviter que le contenu soit cacher derrière la barre de menu */
+  font-family: 'Inter', sans-serif;
+  color: white;
+   min-height: 100vh;
+ background-image:
+    url("../img/photodeco/etoilefond.png"),
+    linear-gradient(to bottom, #080f57 );
+    /* elle permet de repeter l'image */
+    background-repeat: repeat; 
+   background-size: cover 600px auto;
+   background-attachment: fixed;
+}
+
+
+
+/* ordi */
+/* gap est l'espace entre les éléments d'un conteneur qui a display: flex (ou grid). C'est l'écart entre un lien du menu et le suivant */
+/* en gros l'espace entre les menus */
+.menu {
+  display: flex;
+  gap: 20px;
+}
+/* 手机 */
+@media (max-width: 768px) {
+  .menu {
+    display: flex;
+    position: fixed; 
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    /* 最后一个数值是用来调opacité */
+    background-color:rgba(10, 15, 58, 0.8);
+    /* c'set pour brouiller ce qu'il y'a derrière */
+    backdrop-filter: blur(10px);
+
+    padding: 18px 12px;
+    justify-content: space-around;
+    border-radius: 999px;
+    gap: 0;
+  }
+}
+
+/* ce menu c'est pour les lienqu'il y'a dans le bloc de menu (genre accueil /moi ect.. */
+.menu a {
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+}
